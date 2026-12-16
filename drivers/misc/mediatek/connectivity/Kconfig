@@ -275,6 +275,12 @@ config MTK_COMBO_PLAT_PATH
 #
 # MTK COMBO Chip Configuration
 #
+config MTK_CONNFEM
+	tristate "MediaTek ConnFem Driver"
+	depends on MTK_COMBO
+	help
+	  MediaTek Connectivity Front-End Module (ConnFem) driver.
+
 config MTK_COMBO_COMM
 	depends on MTK_COMBO
 	tristate "MediaTek Combo Chip Common part driver"
